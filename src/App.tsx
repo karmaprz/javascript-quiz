@@ -1,5 +1,6 @@
-import "./App.css";
 import { Container, Stack, Typography } from "@mui/material";
+import "./App.css";
+import { Game } from "./Game";
 import { JavaScriptLogo } from "./JavaScriptLogo";
 import { Start } from "./Start";
 import { useQuestionsStore } from "./store/questions";
@@ -23,7 +24,7 @@ function App() {
 					</Typography>
 				</Stack>
 
-				{questions.length === 0 ? <Start /> : <h1>juego</h1>}
+				{questions.length === 0 ? <Start /> : <Game />}
 			</Container>
 		</main>
 	);
